@@ -1,18 +1,20 @@
-# Linear
+# UI Skill
+
+## Linear
 
 An independent Agent Skill for designing, building, and reviewing original web interfaces inspired by Linear's visual style.
 
-## Install
+### Install
 
 Run this in your project and choose your agent when prompted.
 
 ```sh
-npx skills add naymurdev/skills --skill linear
+npx skills add ui-layouts/ui-skill --skill linear
 ```
 
 For Claude Code, target the agent directly with `-a claude-code`. For Codex, use `-a codex`. Add `-g` for a user-wide install.
 
-## Use
+### Use
 
 In Claude Code, invoke `/linear`. In Codex, invoke `$linear`. You can also refer to the skill by name in a request.
 
@@ -20,4 +22,4 @@ In Claude Code, invoke `/linear`. In Codex, invoke `$linear`. You can also refer
 
 > Use the Linear design skill to review our landing page. Check the feature layout, pill buttons, and small-screen typography.
 
-[Read the full guide on skills.sh](https://skills.sh/naymurdev/skills/linear).
+[Read the full guide on skills.sh](https://skills.sh/ui-layouts/ui-skill/linear).
